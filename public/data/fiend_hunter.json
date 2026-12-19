@@ -531,6 +531,83 @@
     {
       "id": "fh_740834_32",
       "category": "三队卷分轴",
+      "title": "accleracter的 高配卷分3队轴（437e+）",
+      "estimatedDamage": "437e+",
+      "battleCode": "FHLBCVPNRJ",
+      "configText": "accleracter的\n高配卷分3队轴（437e+）\n优化版的3队轴，使用到了神UT和小公主。\n跟下面轴相比用到的爆发更多，非卷分玩家慎抄！\n队伍代码：\nFHLBCVPNRJ\n（复制不了就手动输入）\n配置：\n全员满配，斐杰68c，绑原皮\n全员穿魔抗装备！\n由于是卷分轴，3队都要穿满装备\n1队：\n2队：\n3队：",
+      "members": [
+        {
+          "characterName": "神圣悠丝缇亚",
+          "role": "主C输出",
+          "targetDef": 0,
+          "targetMres": 0,
+          "preferDps": true,
+          "preferHp": false
+        }
+      ],
+      "battleFlows": [
+        {
+          "tempId": "924",
+          "spSetting": {
+            "total": 0,
+            "roundAdd": 0
+          },
+          "remark": "垃圾装备能打11e，堪堪低保\n男主可以就放铁面具，有sp再放其他。",
+          "roundCount": 2,
+          "rounds": [
+            {
+              "roundIndex": 1,
+              "turnLabel": "T1",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            },
+            {
+              "roundIndex": 2,
+              "turnLabel": "T3",
+              "extraAdd": 0,
+              "grid": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+              ],
+              "actionOrder": []
+            }
+          ],
+          "requiredCostumes": []
+        }
+      ],
+      "images": [
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_596/h_487/497891/2026/11/18/93854793mxsv08ki.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_594/h_488/497891/2026/11/18/72481963mxsv0vrn.png",
+        "https://cdnimg-v2.gamekee.com/wiki2.0/pro/50118/images/w_596/h_492/497891/2026/11/18/01216246mxsv1b7l.png"
+      ]
+    },
+    {
+      "id": "fh_740834_34",
+      "category": "三队卷分轴",
       "title": "accleracter的 高配3队轴（408e+）",
       "estimatedDamage": "408e+",
       "battleCode": "FH3VZ3A5B8",
@@ -575,7 +652,7 @@
       ]
     },
     {
-      "id": "fh_740834_34",
+      "id": "fh_740834_36",
       "category": "三队卷分轴",
       "title": "Mystery1739的 爆发三队轴（378e+）",
       "estimatedDamage": "378e+",
